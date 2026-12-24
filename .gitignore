@@ -1,0 +1,30 @@
+# Private code, notes and paper
+/analysis/
+/baseline/
+/visualization/
+/backup/
+/docs/
+/human/
+/latex/
+/rebuttal/
+/ccfa-review-reports/
+/NOTES.md
+
+# Data, models and generated outputs (locations are set in .env; may be symlinks)
+/resource
+/outputs
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+.ruff_cache/
+
+# Local configuration and tools
+.env
+.vscode/
+.claude/
+.agents/
+*.log
+*.ses
